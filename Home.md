@@ -59,11 +59,11 @@ echo "MONGODB_URI=mongodb://localhost:27017/iot_data" >> .env
 # Start server
 npm start
 
-### IoT Dashboard Documentation
+## IoT Dashboard Documentation
 
-#### System Architecture
+### System Architecture
 
-##### Component Diagram
+#### Component Diagram
 ```mermaid
 graph TD
     A[React Frontend] -->|WebSocket| B(Express API)
@@ -71,7 +71,7 @@ graph TD
     D[Python Simulator] -->|HTTP POST| B
     B -->|Change Streams| C
     C -->|WebSocket Updates| A
-### Technology Stack
+## Technology Stack
 | Layer        | Technologies Used                     |
 |--------------|---------------------------------------|
 | Frontend     | React, Chart.js, React Icons          |
