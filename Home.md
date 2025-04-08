@@ -59,13 +59,11 @@ echo "MONGODB_URI=mongodb://localhost:27017/iot_data" >> .env
 # Start server
 npm start
 
+### IoT Dashboard Documentation
 
+#### System Architecture
 
-## IoT Dashboard Documentation
-
-### System Architecture
-
-#### Component Diagram
+##### Component Diagram
 ```mermaid
 graph TD
     A[React Frontend] -->|WebSocket| B(Express API)
@@ -73,7 +71,7 @@ graph TD
     D[Python Simulator] -->|HTTP POST| B
     B -->|Change Streams| C
     C -->|WebSocket Updates| A
-## Technology Stack
+### Technology Stack
 | Layer        | Technologies Used                     |
 |--------------|---------------------------------------|
 | Frontend     | React, Chart.js, React Icons          |
@@ -89,7 +87,7 @@ Content-Type: application/json
   "username": "admin",
   "password": "admin123"
 }
-### Device Management
+#### Device Management
 
 POST /api/devices
 Authorization: Bearer <token>
@@ -99,32 +97,32 @@ Content-Type: application/json
   "name": "Living Room Sensor",
   "type": "temperature"
 }
-## Core Features
-### Feature Matrix
+### Core Features
+#### Feature Matrix
 | Feature           | Description                      |
 |-------------------|----------------------------------|
 | Real-Time Monitoring | Live data visualization        |
 | Alert System      | Threshold-based notifications   |
 | Device Management | Register/manage IoT devices     |
-## System Requirements
-### Hardware
+### System Requirements
+#### Hardware
 | Component | Minimum Specs |
 |-----------|---------------|
 | RAM       | 2GB           |
 | Storage   | 500MB         |
-## Configuration
-### Environment Variables
+### Configuration
+#### Environment Variables
 JWT_SECRET=your_secure_secret
 MONGODB_URI=mongodb://localhost:27017/iot_data
-## Troubleshooting
-### Common Issues
+### Troubleshooting
+#### Common Issues
 | Error              | Solution                  |
 |--------------------|---------------------------|
 | Connection refused | Check MongoDB service     |
 | Invalid credentials| Verify password hashing   |
 
-## Development Workflow
-### Branch Strategy
+### Development Workflow
+#### Branch Strategy
 gitGraph
     commit
     branch feature
@@ -132,4 +130,3 @@ gitGraph
     commit
     checkout main
     merge feature
-## License
