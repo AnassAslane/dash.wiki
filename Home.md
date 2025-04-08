@@ -81,6 +81,7 @@ graph TD
 | Security     | JWT, bcrypt, express-rate-limit       |
 ## API Documentation
 ### Authentication
+``` http
 POST /api/auth/login
 Content-Type: application/json
 
@@ -88,8 +89,9 @@ Content-Type: application/json
   "username": "admin",
   "password": "admin123"
 }
+```
 #### Device Management
-
+``` http
 POST /api/devices
 Authorization: Bearer <token>
 Content-Type: application/json
@@ -98,6 +100,7 @@ Content-Type: application/json
   "name": "Living Room Sensor",
   "type": "temperature"
 }
+```
 ### Core Features
 #### Feature Matrix
 | Feature           | Description                      |
@@ -113,8 +116,10 @@ Content-Type: application/json
 | Storage   | 500MB         |
 ### Configuration
 #### Environment Variables
+``` ini
 JWT_SECRET=your_secure_secret
 MONGODB_URI=mongodb://localhost:27017/iot_data
+```
 ### Troubleshooting
 #### Common Issues
 | Error              | Solution                  |
