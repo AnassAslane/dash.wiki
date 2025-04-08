@@ -59,6 +59,8 @@ echo "MONGODB_URI=mongodb://localhost:27017/iot_data" >> .env
 # Start server
 npm start
 
+
+
 ## IoT Dashboard Documentation
 
 ### System Architecture
