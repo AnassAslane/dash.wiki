@@ -71,6 +71,7 @@ graph TD
     D[Python Simulator] -->|HTTP POST| B
     B -->|Change Streams| C
     C -->|WebSocket Updates| A
+```
 ## Technology Stack
 | Layer        | Technologies Used                     |
 |--------------|---------------------------------------|
