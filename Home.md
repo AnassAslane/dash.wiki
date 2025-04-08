@@ -129,6 +129,7 @@ MONGODB_URI=mongodb://localhost:27017/iot_data
 
 ### Development Workflow
 #### Branch Strategy
+```` mermaid
 gitGraph
     commit
     branch feature
@@ -136,3 +137,4 @@ gitGraph
     commit
     checkout main
     merge feature
+```
