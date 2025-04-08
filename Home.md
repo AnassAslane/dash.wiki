@@ -59,36 +59,75 @@ echo "MONGODB_URI=mongodb://localhost:27017/iot_data" >> .env
 # Start server
 npm start
 
-# IoT Dashboard Wiki
+## IoT Dashboard Documentation
 
-## Table of Contents
-- [System Architecture](#system-architecture)
-- [API Documentation](#api-documentation)
-- [Core Features](#core-features)
-- [System Requirements](#system-requirements)
-- [Configuration](#configuration)
-- [Troubleshooting](#troubleshooting)
-- [Development Workflow](#development-workflow)
-- [License & Contact](#license--contact)
+### System Architecture
 
----
-
-## System Architecture
-
-### Component Diagram
+#### Component Diagram
 ```mermaid
 graph TD
-  A[React Frontend] -->|WebSocket| B(Express API)
-  B --> C[(MongoDB)]
-  D[Python Simulator] -->|HTTP POST| B
-  B -->|Change Streams| C
-  C -->|WebSocket Updates| A
-<div class="md-code-block"><pre></pre></div><h3>Technology Stack</h3>
-Layer | Technologies Used
--- | --
-Frontend | React, Chart.js, React Icons
-Backend | Node.js, Express, Socket.io
-Database | MongoDB, Mongoose
-Security | JWT, bcrypt, express-rate-limit
-DevOps | npm, Git, PM2
+    A[React Frontend] -->|WebSocket| B(Express API)
+    B --> C[(MongoDB)]
+    D[Python Simulator] -->|HTTP POST| B
+    B -->|Change Streams| C
+    C -->|WebSocket Updates| A
+## Technology Stack
+| Layer        | Technologies Used                     |
+|--------------|---------------------------------------|
+| Frontend     | React, Chart.js, React Icons          |
+| Backend      | Node.js, Express, Socket.io           |
+| Database     | MongoDB, Mongoose                     |
+| Security     | JWT, bcrypt, express-rate-limit       |
+## API Documentation
+### Authentication
+POST /api/auth/login
+Content-Type: application/json
 
+{
+  "username": "admin",
+  "password": "admin123"
+}
+### Device Management
+
+POST /api/devices
+Authorization: Bearer <token>
+Content-Type: application/json
+
+{
+  "name": "Living Room Sensor",
+  "type": "temperature"
+}
+## Core Features
+### Feature Matrix
+| Feature           | Description                      |
+|-------------------|----------------------------------|
+| Real-Time Monitoring | Live data visualization        |
+| Alert System      | Threshold-based notifications   |
+| Device Management | Register/manage IoT devices     |
+## System Requirements
+### Hardware
+| Component | Minimum Specs |
+|-----------|---------------|
+| RAM       | 2GB           |
+| Storage   | 500MB         |
+## Configuration
+### Environment Variables
+JWT_SECRET=your_secure_secret
+MONGODB_URI=mongodb://localhost:27017/iot_data
+## Troubleshooting
+### Common Issues
+| Error              | Solution                  |
+|--------------------|---------------------------|
+| Connection refused | Check MongoDB service     |
+| Invalid credentials| Verify password hashing   |
+
+## Development Workflow
+### Branch Strategy
+gitGraph
+    commit
+    branch feature
+    checkout feature
+    commit
+    checkout main
+    merge feature
+## License
