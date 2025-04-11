@@ -2,8 +2,7 @@
 
 [![MERN Stack](https://img.shields.io/badge/Stack-MERN-61DAFB?logo=react&logoColor=white)](https://mern.io/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Open Issues](https://img.shields.io/github/issues-raw/yourusername/iot-dashboard)](https://github.com/yourusername/iot-dashboard/issues)
-[![Contributors](https://img.shields.io/github/contributors/yourusername/iot-dashboard)](https://github.com/yourusername/iot-dashboard/graphs/contributors)
+[![code](https://img.shields.io/github/issues-raw/yourusername/iot-dashboard)](https://github.com/AnassAslane/dash)
 
 A real-time IoT monitoring dashboard with user authentication, sensor data visualization, and alert systems.
 
